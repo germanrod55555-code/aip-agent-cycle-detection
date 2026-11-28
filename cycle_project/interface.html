@@ -23,7 +23,7 @@ table{width:100%;border-collapse:collapse;margin-top:20px;font-size:15px}th,td{t
 <p class="foot">μ — число шагов до цикла, λ — длина цикла. Вызовы перехода включают восстановление μ и λ. Память и время измеряются отдельным экспериментом.</p></section>
 <section><h2>2. Агент подготовки отчёта</h2><div class="controls"><label>Сценарий<br><select id="scenario"><option value="loop">Ошибка планировщика</option><option value="success">Успешное выполнение</option><option value="retry">Повторы с прогрессом</option></select></label><button id="run">Запустить агента</button></div>
 <div id="agent" aria-live="polite"></div><p class="foot">Перед каждым действием проверяется полное состояние. Повтор FETCH с новым счётчиком попыток не считается циклом.</p></section>
-<p class="foot">Абельцев Герман Сергеевич · Д-Э 18-25 · 2026<br>Демонстрация работает локально. Внешние сервисы и ключи API не нужны.</p></main>
+<p class="foot">Абельцев Герман Сергеевич · ДЭ 18-25 · 2026<br>Демонстрация работает локально. Внешние сервисы и ключи API не нужны.</p></main>
 <script>
 const $=id=>document.getElementById(id),names={floyd:'Флойд',brent:'Брент',hash:'Своя хеш-таблица',dict:'Python dict'};
 const statuses={cycle:'Цикл найден',terminated:'Завершение',limit:'Лимит проверки'};
