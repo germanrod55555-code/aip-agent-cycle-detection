@@ -2,7 +2,7 @@
 
 ## Открыть программу в браузере
 
-**[Запустить интерактивную демонстрацию](https://german-coursework-lab.lastingpiece10.chatgpt.site/aip/)**
+**[Запустить интерактивную демонстрацию](https://germanrod55555-code.github.io/german/aip/)**
 
 Параметры траектории, сравнение алгоритмов и три сценария агента работают без Python и установки. Это дополнительная JavaScript-версия: результаты и счётчики сверены с Python на 290 траекториях; Map используется как аналог dict. Локальный запуск и материалы курсовой остаются доступны ниже.
 
@@ -63,5 +63,5 @@ python benchmark.py --out results_new --repeats 7
 
 - [Курсовая Word](%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/01%20%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F.%20%D0%90%D0%B8%D0%9F.%20%D0%90%D0%B1%D0%B5%D0%BB%D1%8C%D1%86%D0%B5%D0%B2%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%20%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B5%D0%B2%D0%B8%D1%87.docx).
 - [Курсовая PDF](%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/01%20%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F.%20%D0%90%D0%B8%D0%9F.%20%D0%90%D0%B1%D0%B5%D0%BB%D1%8C%D1%86%D0%B5%D0%B2%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%20%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B5%D0%B2%D0%B8%D1%87.pdf).
-- [Открыть программу в браузере](https://german-coursework-lab.lastingpiece10.chatgpt.site/aip/).
-- [Контрольный пример: код и результат](https://german-coursework-lab.lastingpiece10.chatgpt.site/aip/example.html).
+- [Открыть программу в браузере](https://germanrod55555-code.github.io/german/aip/).
+- [Контрольный пример: код и результат](https://germanrod55555-code.github.io/german/aip/example.html).
